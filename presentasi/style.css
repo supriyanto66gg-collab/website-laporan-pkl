@@ -1,0 +1,512 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263746;
+    background-color: #ffffff;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    background-color: #102A43;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+}
+
+.logo span,
+footer span {
+    color: #4DB6E5;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar ul li a:hover {
+    color: #4DB6E5;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 550px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.tagline {
+    color: #2586BB;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    color: #102A43;
+    font-size: 45px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #2586BB;
+}
+
+.hero-text p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #102A43;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #2586BB;
+}
+
+.hero-image img {
+    width: 400px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* =========================
+   SECTION UMUM
+========================= */
+
+.section {
+    padding: 80px 8%;
+}
+
+.bg-light {
+    background-color: #F1F6FA;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #2586BB;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    color: #102A43;
+    font-size: 32px;
+    margin-top: 10px;
+}
+
+
+/* =========================
+   PROFIL SEKOLAH DAN INSTANSI
+========================= */
+
+.content {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.content.reverse {
+    flex-direction: row-reverse;
+}
+
+.image-box img {
+    width: 400px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.description {
+    flex: 1;
+}
+
+.description h3 {
+    color: #102A43;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.description p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.text-link {
+    color: #2586BB;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =========================
+   PROJECT
+========================= */
+
+.project-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.project-image img {
+    width: 420px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.project-description {
+    flex: 1;
+}
+
+.project-label {
+    color: #2586BB;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.project-description h3 {
+    font-size: 28px;
+    color: #102A43;
+    margin: 15px 0;
+}
+
+.project-description p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.project-info {
+    display: flex;
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.project-info div {
+    flex: 1;
+    padding: 25px;
+    background-color: #F1F6FA;
+    border-radius: 10px;
+}
+
+.project-info h4 {
+    color: #2586BB;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.project-info h3 {
+    color: #102A43;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    line-height: 1.6;
+}
+
+
+/* =========================
+   KEGIATAN PKL
+========================= */
+
+
+/* =========================
+   KEGIATAN PKL
+========================= */
+
+.activity-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.activity-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-7px);
+}
+
+.activity-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-text {
+    padding: 22px;
+}
+
+.activity-text span {
+    color: #2586BB;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.activity-text h3 {
+    color: #102A43;
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.activity-text p {
+    color: #526477;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Responsive Kegiatan */
+
+@media (max-width: 768px) {
+
+    .activity-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .activity-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+/* =========================
+   DOKUMENTASI
+========================= */
+
+.gallery {
+    display: flex;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 33.33%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   PENGALAMAN
+========================= */
+
+.experience {
+    background-color: #F1F6FA;
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.experience-content {
+    max-width: 550px;
+    margin: auto;
+}
+
+.experience-content span {
+    color: #2586BB;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.experience h2 {
+    color: #102A43;
+    font-size: 32px;
+    margin: 15px 0 25px;
+}
+
+.experience p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   PENUTUP
+========================= */
+
+.closing {
+    background-color: #102A43;
+    color: white;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.closing span {
+    color: #4DB6E5;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.closing h2 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+.closing p {
+    max-width: 650px;
+    margin: 0 auto 20px;
+    line-height: 1.8;
+}
+
+.closing h3 {
+    color: #4DB6E5;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #0B1F33;
+    color: white;
+    text-align: center;
+    padding: 30px 8%;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: #A9BAC9;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .content,
+    .content.reverse,
+    .project-content {
+        flex-direction: column;
+    }
+
+    .image-box img,
+    .project-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-container,
+    .project-info,
+    .gallery {
+        flex-direction: column;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+
+}
